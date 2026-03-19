@@ -1,0 +1,5 @@
+Présentation des solutions d'Hébergement physique et logiciels : 
+[présentations solutions hebergement.pptx](https://github.com/user-attachments/files/26112005/presentations.solutions.hebergement.pptx)
+Comment installer Debian 13 sur une machine auto-hébergé : [installation Debian13 auto-hebergement.pdf](https://github.com/user-attachments/files/26111857/installation.Debian13.auto-hebergement.pdf)
+Comment installer Laravel et ses dépendances sur Debian 13 : 
+[installation site Laravel sous Debian 13.pdf](https://github.com/user-attachments/files/26111941/installation.site.laravel.sous.Debian.13.pdf)
