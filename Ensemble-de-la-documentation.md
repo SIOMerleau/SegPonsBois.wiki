@@ -7,4 +7,5 @@ Comment installer Laravel et ses dépendances sur Debian 13 :
 [installation site Laravel sous Debian 13.pdf](https://github.com/user-attachments/files/26111941/installation.site.laravel.sous.Debian.13.pdf)
 
 Comment installer Laravel sur l'hébergeur O2swtich : 
-[installer laravel sur o2switch.pdf](https://github.com/user-attachments/files/26379850/installer.laravel.sur.o2switch.pdf)
+[installer laravel sur o2switch.pdf](https://github.com/user-attachments/files/26437082/installer.laravel.sur.o2switch.pdf)
+
